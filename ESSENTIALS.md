@@ -76,6 +76,8 @@ divmod(a, b)         # returns `(a//b, a%b)` for int
 enumerate(iterable[, start=0])  # returns iterable enumerate object, which itself
                                 # returns tuples w/ count (from `start`) & value (from beginning) each iteration
 ...
+range([start=0,] stop[, step=1])  # returns immutable sequence up to stop index (exclusive); range doesn't support negative start index
+...
 sorted(iterable, key=None, reverse=False)  # returns new sorted list; stable; `key` is single arg function to extract comparison key
 staticmethod(function)    # `@staticmethod` decorator function: `method = staticmethod(function)`; no `self` or `cls` arg
 str(object[, encoding='utf-8', errors='strict'])  # returns string version of `object`
