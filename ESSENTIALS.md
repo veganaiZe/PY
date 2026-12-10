@@ -76,6 +76,17 @@ divmod(a, b)         # returns `(a//b, a%b)` for int
 enumerate(iterable[, start=0])  # returns iterable enumerate object, which itself
                                 # returns tuples w/ count (from `start`) & value (from beginning) each iteration
 ...
+open(path, mode='r', buffering=-1, encoding=None, errors=None, newline=None, closefd=True, opener=None)
+        # 'b' - returns a binary `bytes` object
+        # 't' - returns a text `str` object (default)
+        # 'r' - for read (default)
+        # 'w' - for write
+        # 'a' - for write; append if file exists
+        # '+' - for read & write
+        # 'x' - for exclusive creation; fail if file exists; 3.3+
+        # with open('data.bin', 'rb') as f: ...
+ord(character)  # returns ascii byte value / unicode codepoint
+...
 range([start=0,] stop[, step=1])  # returns immutable sequence up to stop index (exclusive); range doesn't support negative start index
 ...
 sorted(iterable, key=None, reverse=False)  # returns new sorted list; stable; `key` is single arg function to extract comparison key
