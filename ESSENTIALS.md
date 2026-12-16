@@ -158,29 +158,29 @@ deque.rotate(n=1)
   - Equality operation includes checking order
 ```py
 list(d)
-len(d)
-d[key]  # `collections.Counter` returns `0` for missing items instead of raising `KeyError`
-d[key] = value
-del d[key]
-key in d
-key not in d
+len(d)  # O(1)
+d[key]  # `collections.Counter` returns `0` for missing items instead of raising `KeyError`; O(1) average; O(n) worst
+d[key] = value  # O(1) average; O(n) worst
+del d[key]      # O(1) average; O(n) worst
+key in d        # O(1) average; O(n) worst
+key not in d    # O(1) average; O(n) worst
 iter(d)
 dict.clear()
-dict.copy()
+dict.copy()     # O(n)
 dict.fromkeys(iterable, value=None, /)  # class method
-dict.get(key, default=None, /)
+dict.get(key, default=None, /)          # O(1) average; O(n) worst
 dict.items()
 dict.keys()
 collections.OrderedDict().move_to_end(key, last=True)  # to right end; `last=False` to beginning; raises `KeyError`
-dict.pop(key[, default])
-dict.popitem()    # LIFO order in 3.7+
+dict.pop(key[, default])  # O(1) average; O(n) worst
+dict.popitem()            # LIFO order in 3.7+
 collections.OrderedDict().popitem(last=True)  # LIFO; `last=False` is FIFO
 dict.reversed(d)  # returns reversed iterator over keys; same as `reversed(d.keys())`; 3.8+
 dict.setdefault(key, default=None, /)
-dict.update(key_value_pairs)
+dict.update(key_value_pairs)  # O(len(key_value_pairs))
 dict.values()
 d | other   # 3.9+
-d |= other  # 3.9+
+d |= other  # O(len(other)); 3.9+
 ```
 
 
