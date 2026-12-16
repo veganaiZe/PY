@@ -146,13 +146,13 @@ deque.rotate(n=1)
 
 ## [🛒 Data Structures](https://docs.python.org/3/tutorial/datastructures.html)
 
-### [Dict](https://docs.python.org/3/builtins/stdtypes.html#mapping-types-dict-frozendict)
-* `dict` (built-in)
+### Dict
+* [`dict`](https://docs.python.org/3/builtins/stdtypes.html#mapping-types-dict-frozendict) (built-in)
   - Optimal mapping
   - Optimal updates
   - Optimal space efficiency
   - Remembers insertion order: [PyPy 2.5](https://doc.pypy.org/en/latest/release-2.5.0.html#highlights) & [CPython 3.6](https://docs.python.org/3.6/whatsnew/changelog.html#id135); all implementations 3.7+
-* `collections.OrderedDict`
+* [`collections.OrderedDict`](https://docs.python.org/3/library/collections.html#ordereddict-objects)
   - Optimal insertion-order tracking
   - Optimal (frequent) reordering
   - Equality operation includes checking order
