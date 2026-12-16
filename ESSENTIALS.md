@@ -146,7 +146,7 @@ deque.rotate(n=1)
 
 ## [🛒 Data Structures](https://docs.python.org/3/tutorial/datastructures.html)
 
-### [Dict](https://docs.python.org/3/library/stdtypes.html#mapping-types-dict)
+### [Dict](https://docs.python.org/3/builtins/stdtypes.html#mapping-types-dict-frozendict)
 * `dict` (built-in)
   - Optimal mapping
   - Optimal updates
