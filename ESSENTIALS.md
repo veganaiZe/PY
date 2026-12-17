@@ -171,7 +171,7 @@ dict.fromkeys(iterable, value=None, /)  # class method
 dict.get(key, default=None, /)          # O(1) average; O(n) worst
 dict.items()
 dict.keys()
-collections.OrderedDict().move_to_end(key, last=True)  # to right end; `last=False` to beginning; raises `KeyError`
+collections.OrderedDict().move_to_end(key, last=True)  # `d[k] = d.pop(k)`; `last=False` to first; raises `KeyError`
 dict.pop(key[, default])  # O(1) average; O(n) worst
 dict.popitem()            # LIFO order in 3.7+
 collections.OrderedDict().popitem(last=True)  # LIFO; `last=False` is FIFO
