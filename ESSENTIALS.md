@@ -72,7 +72,7 @@ bin(integer)         # binary string; `format(integer, 'b')` for no prefix
 bool(object)         # True unless __bool__() is False or __len__() is zero; no arg is False
                      # Falsies: None, False, 0, '', (), [], { }, set(), range(0)
 ...
-divmod(a, b)         # returns `(a//b, a%b)` for int
+divmod(a, b)         # returns `(a//b, a%b)` for int; `math.floor(a/b)` or 1 less for float
 enumerate(iterable[, start=0])  # returns iterable enumerate object, which itself
                                 # returns tuples w/ count (from `start`) & value (from beginning) each iteration
 ...
