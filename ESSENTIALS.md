@@ -223,9 +223,9 @@ def heapsort(sequence):
   list.copy()
   list.count(x)
   list.extend(iterable)
-  list.insert(i, x)  # insert before element `i`; `list.insert(0, x)` is front
+  list.insert(i, x)   # insert before element `i`; `list.insert(0, x)` is front
   list.index(x[, start[, end]])
-  list.pop([i])
+  list.pop(index=-1)  # removes and returns item; raises IndexError if out of range or list is empty
   list.remove(x)
   list.reverse()
   list.sort(*, key=None, reverse=False)  # sort list in-place; use `sorted()` function for new list
