@@ -157,20 +157,26 @@ deque.rotate(n=1)
   - Optimal (frequent) reordering
   - Equality operation includes checking order
 ```py
-list(d)
-len(d)  # O(1)
-d[key]  # `collections.Counter` returns `0` for missing items instead of raising `KeyError`; O(1) average; O(n) worst
+dict(**kwargs)            # dict(a=1, b=2)
+dict(mapping, **kwargs)   # dict({ 'a': 1, 'b': 2 }, c=3)
+dict(iterable, **kwargs)  # dict([('a',1), ('b',2)], c=3); dict(zip(['a','b'], [1,2]), c=3)
+{ 'a': 1, 'b': 2 }
+{ n: n**2 for n in range(5) }
+
+list(d)  # returns list of keys
+len(d)   # O(1)
+d[key]   # `collections.Counter` returns `0` for missing items instead of raising `KeyError`; O(1) average; O(n) worst
 d[key] = value  # O(1) average; O(n) worst
 del d[key]      # O(1) average; O(n) worst
 key in d        # O(1) average; O(n) worst
 key not in d    # O(1) average; O(n) worst
-iter(d)
-dict.clear()
+iter(d)         # returns iterator over keys; same as `iter(d.keys())`
+dict.clear()    # removes all items
 dict.copy()     # O(n)
 dict.fromkeys(iterable, value=None, /)  # class method
 dict.get(key, default=None, /)          # O(1) average; O(n) worst
-dict.items()
-dict.keys()
+dict.items()    # returns new view of (key, value) pairs
+dict.keys()     # returns new view of keys
 collections.OrderedDict().move_to_end(key, last=True)  # `d[k] = d.pop(k)`; `last=False` to first; raises `KeyError`
 dict.pop(key[, default])  # O(1) average; O(n) worst
 dict.popitem()            # LIFO order in 3.7+
@@ -178,9 +184,9 @@ collections.OrderedDict().popitem(last=True)  # LIFO; `last=False` is FIFO
 dict.reversed(d)  # returns reversed iterator over keys; same as `reversed(d.keys())`; 3.8+
 dict.setdefault(key, default=None, /)
 dict.update(key_value_pairs)  # O(len(key_value_pairs))
-dict.values()
-d | other   # 3.9+
-d |= other  # O(len(other)); 3.9+
+dict.values()     # returns new view of values
+d | other         # 3.9+
+d |= other        # O(len(other)); 3.9+
 ```
 
 
