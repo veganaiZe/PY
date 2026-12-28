@@ -224,6 +224,7 @@ def heapsort(sequence):
 ### [List](https://docs.python.org/3/library/stdtypes.html#list)
 * [_Methods_](https://docs.python.org/3/tutorial/datastructures.html#more-on-lists)
   ```python
+  len(  
   list.append(x)
   list.clear()
   list.copy()
@@ -233,8 +234,8 @@ def heapsort(sequence):
   list.index(x[, start[, end]])
   list.pop(index=-1)  # removes and returns item; raises IndexError if out of range or list is empty
   list.remove(x)
-  list.reverse()
-  list.sort(*, key=None, reverse=False)  # sort list in-place; use `sorted()` function for new list
+  list.reverse()      # reverse elements in place; O(n) worst
+  list.sort(*, key=None, reverse=False)  # sort list in-place; use `sorted()` function for new list; O(n log n) worst
   ```
 * [_Comprehensions_](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)
 
@@ -253,38 +254,44 @@ s = { ch for ch in 'abc' }
 len(s)
 x [not] in s
 
-.isdisjoint(other)  # True if no common elements; disjoint if intersection is empty set
-.issubset(other)
-set <= other        # True if every element is in other
-set < other         # True if set <= other and set != other; a proper subset
-.issuperset(other)
-set >= other        # True if every element in other is set
-set > other         # True if set >= other and set != other; a proper superset
-.union(*others)
-set | other | ...   # Return new set with elements from set and others
-.intersection(*others)
-set & other & ...   # Return new set with elements common to set and others
-.difference(*others)
-set - other - ...   # Return new set with elements in set that aren't in others
-.symmetric_difference(other)
-set ^ other         # Return new set with elements in either set or other but not both
-.copy()             # Return shallow copy
+set.isdisjoint(other)  # True if no common elements; when intersection is empty set
+
+set.issubset(other)    # True if every element is in other
+set <= other           #
+set < other            # True if proper subset; `set <= other and set != other`
+
+set.issuperset(other)  # True if every element in other is set
+set >= other           #
+set > other            # True if proper superset; `set >= other and set != other`
+
+set.union(*others)     # Returns new set with all elements from set and others
+set | other | ...      #
+
+set.intersection(*others)  # Returns new set with only common elements
+set & other & ...          #
+
+set.difference(*others)    # Returns new set with elements not in others
+set - other - ...          #
+
+set.symmetric_difference(other)  # Returns new set with elements found in either set, but not both
+set ^ other                      #
+
+set.copy()                 # Returns shallow copy
 
 ### Mutation Operations ###
-.update(*others)
-set |= other | ...    # Update set, adding elements from others
-.intersection_update(*others)
-set &= other & ...    # Update set, keeping elements found in it and others
-.difference_update(*others)
-set -= other | ...    # Update set, removing elements found in others
-.symmetric_difference_update(other, /)
-set ^= other       # Update set, keeping elements found in either set, but not both
-.add(element)      # Add element to set
-.remove(element)   # Remove element from set; Raises KeyError if element isn't in set
-.discard(element)  # Remove element from set if present
-.pop()    # Remove and return arbitrary element from set; Raises KeyError if set is empty
-.clear()  # Remove all elements from set
-
+set.update(*others)  # Adds elements from others
+set |= other | ...   #
+set.intersection_update(*others)  # Keeps elements found in it and others
+set &= other & ...                #
+set.difference_update(*others)  # Removes elements found in others
+set -= other | ...              #
+set.symmetric_difference_update(other, /)  # Keeps elements found in either set, but not both
+set ^= other                               #
+set.add(element)      # Add element to set
+set.remove(element)   # Remove element from set; Raises KeyError if element isn't in set
+set.discard(element)  # Remove element from set if present
+set.pop()    # Remove and return arbitrary element from set; Raises KeyError if set is empty
+set.clear()  # Remove all elements from set
 ```
 
 ### [Str](https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str)
