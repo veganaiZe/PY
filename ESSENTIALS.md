@@ -224,16 +224,20 @@ def heapsort(sequence):
 ### [List](https://docs.python.org/3/library/stdtypes.html#list)
 * [_Methods_](https://docs.python.org/3/tutorial/datastructures.html#more-on-lists)
   ```python
-  len(  
-  list.append(x)
+  list(iterable=())  # []
+  list('abc')        # ['a', 'b', 'c']
+  [x for x in iterable]
+  
+  len(list)
+  list.append(obj)    # add obj to end; like `a[len(a):] = [x]`
   list.clear()
-  list.copy()
-  list.count(x)
-  list.extend(iterable)
-  list.insert(i, x)   # insert before element `i`; `list.insert(0, x)` is front
-  list.index(x[, start[, end]])
+  list.copy()         # returns shallow copy; like `a[:]`
+  list.count(value)   # returns count of `value` in list
+  list.extend(iterable)  # appends each item from `iterable`; like `a[len(a):] = iterable`
+  list.insert(i, x)      # insert before element `i`; `list.insert(0, x)` is front
+  list.index(value[, start[, end]])  # returns index of `value`; raises `ValueError` if no such item
   list.pop(index=-1)  # removes and returns item; raises IndexError if out of range or list is empty
-  list.remove(x)
+  list.remove(value)
   list.reverse()      # reverse elements in place; O(n) worst
   list.sort(*, key=None, reverse=False)  # sort list in-place; use `sorted()` function for new list; O(n log n) worst
   ```
